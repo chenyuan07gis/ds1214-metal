@@ -1,0 +1,29 @@
+DS1214 Metal
+
+Original project code is distributed under Apache-2.0. See LICENSE.
+The sources under src/ include modified and specialized Metal shader bodies.
+Retain the notices and licenses in this distribution.
+
+DeepSeek V4.1
+Copyright (c) 2023 DeepSeek. MIT, see licenses/DeepSeek-LICENSE.
+tools/formatting.py is derived from encoding/encoding.py in
+deepseek-ai/DeepSeek-V4.1-Flash-1214 at 1589ebaad349c28fa53ee02584ff0b48c1728522.
+
+oMLX 0.8.8 (https://github.com/jundot/omlx)
+The compiled-at-runtime shader sources were adapted from the DeepSeek V4.1
+implementation in omlx/patches/deepseek_v41 (decode_layer, decode_moe,
+decode_nax, gemv, decode_fused, activation and packed_kv under MIT, kernels
+and packed_attention under Apache-2.0), and custom_kernels/nax_tiles under
+Apache-2.0. Changes include standalone buffer interfaces, entry points,
+fixed geometries, multi-row verification, packing, sliding-window storage,
+routing, and reductions. The original Python runtime is not bundled.
+
+MLX
+Copyright (c) 2023-2025 Apple Inc. MIT, see licenses/MLX-LICENSE.
+Some NAX tile helpers include Apple-derived code.
+
+tools/engram.py adapts oMLX's MIT-licensed Engram implementation.
+The model and tokenizer are available separately from
+bspar/DeepSeek-V4.1-Flash-1214-Uncensored-oQ4e-ngram-mtp. Its license is
+reproduced in licenses/Model-MIT. No weights, benchmark input, answers,
+or inference caches are distributed.

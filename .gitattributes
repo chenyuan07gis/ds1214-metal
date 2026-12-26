@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.metal text eol=lf
+*.inc text eol=lf
+*.mm text eol=lf
